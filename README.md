@@ -60,6 +60,5 @@ Follow along with the YouTube video for full walkthrough. 👨‍💼
 📜 License
 Hey, I’m R. Adithya, a Data Analyst and a second-year undergraduate BBA student. This is my first project, and I hope you find it satisfactory.
 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
-Hey, I’m R. Adithya, a Data Analyst and a second-year undergraduate BBA student. This is my first project, and I hope you find it satisfactory.MIT — feel free to fork, star, and use in your portfolio.
 
 👨‍💻 About the Author
